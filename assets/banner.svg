@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Bishwojit Chhetri - CS student, data science and quant finance">
+  <rect width="1200" height="320" fill="#08090a"/>
+  <g stroke="#16181b" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M100 0 V320 M300 0 V320 M500 0 V320 M700 0 V320 M900 0 V320 M1100 0 V320"/>
+  </g>
+  <g fill="#c8ff3d">
+    <circle cx="1010" cy="120" r="2.5" opacity="0.9"/>
+    <circle cx="1060" cy="150" r="1.8" opacity="0.6"/>
+    <circle cx="1110" cy="110" r="2.2" opacity="0.75"/>
+    <circle cx="1150" cy="170" r="1.5" opacity="0.5"/>
+    <circle cx="1040" cy="205" r="1.8" opacity="0.55"/>
+    <circle cx="1100" cy="230" r="2.4" opacity="0.8"/>
+    <circle cx="960" cy="185" r="1.6" opacity="0.45"/>
+    <circle cx="1145" cy="90" r="1.4" opacity="0.4"/>
+  </g>
+  <g stroke="#c8ff3d" stroke-width="1" opacity="0.35">
+    <path d="M960 185 L1040 205 L1100 230 M1010 120 L1060 150 L1110 110 M1145 90 L1150 170"/>
+  </g>
+  <rect x="60" y="60" width="6" height="200" fill="#c8ff3d"/>
+  <text x="100" y="102" font-family="Consolas, Menlo, monospace" font-size="17" fill="#9aa0a6" letter-spacing="5">SIGNAL ROOM · KTM 28.39°N / 84.12°E</text>
+  <text x="96" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#ecedea">Bishwojit Chhetri</text>
+  <text x="100" y="232" font-family="Consolas, Menlo, monospace" font-size="19" fill="#c8ff3d" letter-spacing="3">CS STUDENT · DATA SCIENCE &amp; QUANT FINANCE</text>
+  <path d="M100 252 H520" stroke="#2a2e33" stroke-width="1"/>
+  <text x="100" y="278" font-family="Consolas, Menlo, monospace" font-size="15" fill="#9aa0a6" letter-spacing="2">NEPAL · BUILDING AT THE INTERSECTION OF CODE, DATA AND CAPITAL</text>
+</svg>
