@@ -6,7 +6,7 @@
 
 ### Hi, I'm Bishwojit
 
-Final-year **BTech Computer Science** student from Nepal, building at the intersection of *code, data and capital*: data science and ML, Python backends, and NEPSE market analysis. I learn by shipping real systems, not tutorials.
+Final-year **BTech Computer Science** student from Nepal, studying at **Maharishi Markandeshwar (Deemed to be University)**, M.M. Engineering College, Mullana, Ambala (Haryana, India) - building at the intersection of *code, data and capital*: data science and ML, Python backends, and NEPSE market analysis. I learn by shipping real systems, not tutorials.
 
 ## Selected work
 
